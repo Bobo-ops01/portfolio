@@ -42,3 +42,11 @@ footer {
 li {
   margin-bottom: 4px;
 }
+nav a {
+  margin-right: 16px;
+}
+
+a:focus-visible {
+  outline: 3px solid #1f5f5b;
+  outline-offset: 3px;
+}
