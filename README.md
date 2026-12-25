@@ -5,6 +5,7 @@ A personal portfolio website showcasing my experience as a remote executive assi
 ## About
 
 This site presents my work experience, skills, education and certifications in one place. It is a static site, which means it needs no server or build step.
+![Screenshot of my portfolio homepage showing my name, summary and navigation](screenshot.png)
 
 ## Built with
 
