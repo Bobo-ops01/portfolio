@@ -19,7 +19,7 @@ This site presents my work experience, skills, education and certifications in o
 
 ## Live site
 
-Coming soon (to be hosted on GitHub Pages).
+https://bobo-ops01.github.io/portfolio/
 
 ## Contact
 
